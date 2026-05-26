@@ -1,0 +1,1 @@
+﻿{"types":{"Person":{"required":["name"]},"Project":{"required":["name","status"]},"Task":{"required":["title","status"]}}}

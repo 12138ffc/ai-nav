@@ -1,0 +1,8 @@
+[0:v]drawtext=text='日耀当空，金秋的阳光':fontcolor=white:fontsize=46:x=(w-text_w)/2:y=(h-text_h)/2-40:fontfile='C\:/Windows/Fonts/msyhbd.ttc':enable='between(t,0,2.5)',
+drawtext=text='懒洋洋的洒在南国大地。':fontcolor=white:fontsize=46:x=(w-text_w)/2:y=(h-text_h)/2-40:fontfile='C\:/Windows/Fonts/msyhbd.ttc':enable='between(t,2,4.5)',
+drawtext=text='\"砰！\"':fontcolor=#FF4444:fontsize=80:x=(w-text_w)/2:y=(h-text_h)/2-40:fontfile='C\:/Windows/Fonts/msyhbd.ttc':enable='between(t,4,5.5)',
+drawtext=text='全场目光，落于高台之上':fontcolor=white:fontsize=46:x=(w-text_w)/2:y=(h-text_h)/2+40:fontfile='C\:/Windows/Fonts/msyhbd.ttc':enable='between(t,5,8)',
+drawtext=text='\"叶晨，此次比试通过！\"':fontcolor=#FFD700:fontsize=48:x=(w-text_w)/2:y=(h-text_h)/2+40:fontfile='C\:/Windows/Fonts/simkai.ttf':enable='between(t,7.5,10.5)',
+drawtext=text='少年嘴角浮现一抹嘲讽：':fontcolor=white:fontsize=42:x=(w-text_w)/2:y=(h-text_h)/2-40:fontfile='C\:/Windows/Fonts/msyhbd.ttc':enable='between(t,10,12.5)',
+drawtext=text='\"承让了。\"':fontcolor=#00BFFF:fontsize=56:x=(w-text_w)/2:y=(h-text_h)/2-40:fontfile='C\:/Windows/Fonts/msyhbd.ttc':enable='between(t,12,14)',
+drawtext=text='→ 点击查看《日耀当空》全文':fontcolor=#FFD700:fontsize=32:x=(w-text_w)/2:y=(h-text_h)/2-40:fontfile='C\:/Windows/Fonts/msyhbd.ttc':enable='between(t,14,18)'[v]

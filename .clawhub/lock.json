@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "skills": {
+    "desktop-control-win": {
+      "version": "1.0.1",
+      "installedAt": 1778701855298
+    },
+    "skill-vetter": {
+      "version": "1.0.0",
+      "installedAt": 1778702379986
+    },
+    "humanizer": {
+      "version": "1.0.0",
+      "installedAt": 1778702753660
+    },
+    "proactive-agent": {
+      "version": "3.1.0",
+      "installedAt": 1778702892952
+    },
+    "character-consistency-workflow": {
+      "version": "1.0.0",
+      "installedAt": 1778795124906
+    },
+    "seedance2-storyboard-generator": {
+      "version": "1.0.0",
+      "installedAt": 1778795235808
+    },
+    "image-generation": {
+      "version": "1.0.3",
+      "installedAt": 1778795278673
+    },
+    "find-skills-skill": {
+      "version": "1.0.0",
+      "installedAt": 1779128731203
+    },
+    "computer-use-windows": {
+      "version": "0.1.1",
+      "installedAt": 1779129129688
+    },
+    "ontology": {
+      "version": "1.0.4",
+      "installedAt": 1779140808110
+    },
+    "tavily": {
+      "version": "1.0.0",
+      "installedAt": 1779141217132
+    },
+    "pyautogui-controller": {
+      "version": "1.0.1",
+      "installedAt": 1779142633615
+    }
+  }
+}

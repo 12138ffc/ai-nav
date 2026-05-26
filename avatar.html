@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head><style>
+body { margin: 0; background: #0a0a1a; display: flex; justify-content: center; align-items: center; height: 100vh; }
+canvas { border-radius: 50%; }
+</style></head>
+<body>
+<canvas id="c" width="200" height="200"></canvas>
+<script>
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+const cx = 100, cy = 100;
+
+// 背景
+ctx.fillStyle = '#0a0a1a';
+ctx.beginPath();
+ctx.arc(cx, cy, 100, 0, Math.PI*2);
+ctx.fill();
+
+// 左翅渐变
+let g = ctx.createLinearGradient(30,30,100,120);
+g.addColorStop(0, 'rgba(0,188,212,0.9)');
+g.addColorStop(1, 'rgba(26,35,126,0.6)');
+ctx.fillStyle = g;
+ctx.beginPath();
+ctx.moveTo(100,90);
+ctx.quadraticCurveTo(60,40,40,70);
+ctx.quadraticCurveTo(30,95,65,105);
+ctx.quadraticCurveTo(85,108,100,100);
+ctx.fill();
+ctx.beginPath();
+ctx.moveTo(100,100);
+ctx.quadraticCurveTo(50,115,35,135);
+ctx.quadraticCurveTo(25,155,65,150);
+ctx.quadraticCurveTo(85,145,100,115);
+ctx.fill();
+
+// 右翅
+ctx.fillStyle = g;
+ctx.beginPath();
+ctx.moveTo(100,90);
+ctx.quadraticCurveTo(140,40,160,70);
+ctx.quadraticCurveTo(170,95,135,105);
+ctx.quadraticCurveTo(115,108,100,100);
+ctx.fill();
+ctx.beginPath();
+ctx.moveTo(100,100);
+ctx.quadraticCurveTo(150,115,165,135);
+ctx.quadraticCurveTo(175,155,135,150);
+ctx.quadraticCurveTo(115,145,100,115);
+ctx.fill();
+
+// 身体
+g = ctx.createRadialGradient(100,110,2,100,110,8);
+g.addColorStop(0, '#26c6da');
+g.addColorStop(1, '#0d47a1');
+ctx.fillStyle = g;
+ctx.beginPath();
+ctx.ellipse(100,110,4,22,0,0,Math.PI*2);
+ctx.fill();
+
+// 触角
+ctx.strokeStyle = 'rgba(0,188,212,0.8)';
+ctx.lineWidth = 1.5;
+ctx.beginPath();
+ctx.moveTo(100,88);
+ctx.quadraticCurveTo(88,60,72,52);
+ctx.stroke();
+ctx.beginPath();
+ctx.moveTo(100,88);
+ctx.quadraticCurveTo(112,60,128,52);
+ctx.stroke();
+
+ctx.fillStyle = '#00bcd4';
+ctx.beginPath(); ctx.arc(72,52,3,0,Math.PI*2); ctx.fill();
+ctx.beginPath(); ctx.arc(128,52,3,0,Math.PI*2); ctx.fill();
+
+// 装饰点
+ctx.fillStyle = 'rgba(77,208,225,0.5)';
+ctx.beginPath(); ctx.arc(62,88,2.5,0,Math.PI*2); ctx.fill();
+ctx.beginPath(); ctx.arc(48,108,2,0,Math.PI*2); ctx.fill();
+ctx.beginPath(); ctx.arc(138,88,2.5,0,Math.PI*2); ctx.fill();
+ctx.beginPath(); ctx.arc(152,108,2,0,Math.PI*2); ctx.fill();
+
+// 发光效果 - 外发光线
+ctx.strokeStyle = 'rgba(0,188,212,0.15)';
+ctx.lineWidth = 4;
+ctx.beginPath();
+ctx.arc(cx, cy, 90, 0, Math.PI*2);
+ctx.stroke();
+</script>
+</body>
+</html>

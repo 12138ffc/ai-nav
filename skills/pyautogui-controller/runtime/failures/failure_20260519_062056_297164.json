@@ -1,0 +1,47 @@
+{
+  "command": "激活千牛窗口",
+  "intent": {
+    "action": "unknown",
+    "raw_command": "激活千牛窗口",
+    "target_text": null,
+    "target_type": null,
+    "input_text": null,
+    "url": null,
+    "app_name": null,
+    "position_hint": null,
+    "constraints": {},
+    "confidence": 0.3,
+    "children": []
+  },
+  "step": {
+    "id": "step_001",
+    "action": "unknown",
+    "description": "未识别动作: 激活千牛窗口",
+    "params": {},
+    "success_criteria": {},
+    "retry_policy": {
+      "max_retries": 2
+    },
+    "fallbacks": []
+  },
+  "result": {
+    "success": false,
+    "action": "unknown",
+    "target": null,
+    "before_state": {
+      "screenshot": "runtime\\screenshots\\state_20260519_062056_250074.png",
+      "timestamp": 1779142856.2960856,
+      "region": null
+    },
+    "after_state": {},
+    "evidence": {},
+    "error": "unsupported step",
+    "attempts": 1
+  },
+  "runtime": {
+    "active_window": "OpenClaw 控制 和另外 2 个页面 - 个人 - Microsoft​ Edge",
+    "backend_mode": "browser",
+    "last_target": null,
+    "history_tail": []
+  }
+}

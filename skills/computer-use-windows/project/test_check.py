@@ -1,0 +1,9 @@
+import encodings
+print('encodings ok')
+import pyautogui
+print('pyautogui ok')
+import mss
+print('mss ok')
+import psutil
+print('psutil ok')
+print('ALL GOOD')

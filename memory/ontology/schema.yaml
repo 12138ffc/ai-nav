@@ -1,0 +1,18 @@
+types:
+  Person:
+    required:
+    - name
+  Project:
+    required:
+    - name
+    - status
+  Task:
+    required:
+    - title
+    - status
+  Product:
+    required:
+    - name
+  Store:
+    required:
+    - name
